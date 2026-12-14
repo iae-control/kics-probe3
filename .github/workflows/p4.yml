@@ -1,0 +1,16 @@
+name: p4
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: p4
+        run: |
+          set +e
+          echo "RUNNER=$(hostname) OS=$(uname -a)"
+          curl -sS -m 15 -o /dev/null -w 'CTRL=%{http_code} %{time_total}\n' -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" -k https://www.kics.go.kr/
+          echo CTRL_DONE
