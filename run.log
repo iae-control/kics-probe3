@@ -1,0 +1,297 @@
+p	Set up job	﻿2026-12-14T10:14:15.6948014Z Current runner version: '2.338.2'
+p	Set up job	2026-12-14T10:14:15.6986757Z ##[group]Runner Image Provisioner
+p	Set up job	2026-12-14T10:14:15.6988233Z Hosted Compute Agent
+p	Set up job	2026-12-14T10:14:15.6989478Z Version: 20261111.635
+p	Set up job	2026-12-14T10:14:15.6990606Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+p	Set up job	2026-12-14T10:14:15.6991974Z Build Date: 2026-11-11T01:49:01Z
+p	Set up job	2026-12-14T10:14:15.6993608Z Worker ID: {79c67664-75ce-4426-abc2-78ec9e7e9eaf}
+p	Set up job	2026-12-14T10:14:15.6994868Z Region: southcentralus
+p	Set up job	2026-12-14T10:14:15.6995834Z Cloud: Azure
+p	Set up job	2026-12-14T10:14:15.6996861Z ##[endgroup]
+p	Set up job	2026-12-14T10:14:15.6999311Z ##[group]Operating System
+p	Set up job	2026-12-14T10:14:15.7000547Z Ubuntu
+p	Set up job	2026-12-14T10:14:15.7001589Z 26.04.1
+p	Set up job	2026-12-14T10:14:15.7002547Z LTS
+p	Set up job	2026-12-14T10:14:15.7003915Z ##[endgroup]
+p	Set up job	2026-12-14T10:14:15.7004859Z ##[group]Runner Image
+p	Set up job	2026-12-14T10:14:15.7006049Z Image: ubuntu-26.04
+p	Set up job	2026-12-14T10:14:15.7007147Z Version: 20261129.15.1
+p	Set up job	2026-12-14T10:14:15.7009208Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+p	Set up job	2026-12-14T10:14:15.7012196Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+p	Set up job	2026-12-14T10:14:15.7014142Z ##[endgroup]
+p	Set up job	2026-12-14T10:14:15.7016188Z ##[group]GITHUB_TOKEN Permissions
+p	Set up job	2026-12-14T10:14:15.7019668Z Contents: read
+p	Set up job	2026-12-14T10:14:15.7020704Z Metadata: read
+p	Set up job	2026-12-14T10:14:15.7021641Z Packages: read
+p	Set up job	2026-12-14T10:14:15.7022783Z ##[endgroup]
+p	Set up job	2026-12-14T10:14:15.7026195Z Secret source: Actions
+p	Set up job	2026-12-14T10:14:15.7028635Z Cache mode: write
+p	Set up job	2026-12-14T10:14:15.7030338Z Prepare workflow directory
+p	Set up job	2026-12-14T10:14:15.7388156Z Prepare all required actions
+p	Set up job	2026-12-14T10:14:15.7461091Z Getting action download info
+p	Set up job	2026-12-14T10:14:16.0851038Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+p	Set up job	2026-12-14T10:14:16.2992491Z Complete job name: p
+p	Run actions/checkout@v4	﻿2026-12-14T10:14:16.4021602Z ##[group]Run actions/checkout@v4
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4022572Z with:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4023261Z   repository: iae-control/kics-probe3
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4027199Z   token: ***
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4027686Z   ssh-strict: true
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4028195Z   ssh-user: git
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4028698Z   persist-credentials: true
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4029226Z   clean: true
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4029718Z   sparse-checkout-cone-mode: true
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4030289Z   fetch-depth: 1
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4030768Z   fetch-tags: false
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4031254Z   show-progress: true
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4031746Z   lfs: false
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4032203Z   submodules: false
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4032811Z   set-safe-directory: true
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4033484Z   allow-unsafe-pr-checkout: false
+p	Run actions/checkout@v4	2026-12-14T10:14:16.4034326Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7364475Z Syncing repository: iae-control/kics-probe3
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7368452Z ##[group]Getting Git version info
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7370107Z Working directory is '/home/runner/work/kics-probe3/kics-probe3'
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7372860Z [command]/usr/bin/git version
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7409402Z git version 2.56.1
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7437225Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7455128Z Temporarily overriding HOME='/home/runner/work/_temp/36e1237e-675a-4bcb-a3d1-43e88f9ccf8a' before making global git config changes
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7458665Z Adding repository directory to the temporary git global config as a safe directory
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7463301Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kics-probe3/kics-probe3
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7579711Z Deleting the contents of '/home/runner/work/kics-probe3/kics-probe3'
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7587558Z ##[group]Initializing the repository
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7594733Z [command]/usr/bin/git init /home/runner/work/kics-probe3/kics-probe3
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7767191Z hint: Using 'master' as the name for the initial branch. This default branch name
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7770374Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7772909Z hint: to use in all of your new repositories, which will suppress this warning,
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7775641Z hint: call:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7776990Z hint:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7778530Z hint: 	git config --global init.defaultBranch <name>
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7780285Z hint:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7781907Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7784654Z hint: 'development'. The just-created branch can be renamed via this command:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7786957Z hint:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7790058Z hint: 	git branch -m <name>
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7791658Z hint:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7793718Z hint: Disable this message with "git config set advice.defaultBranchName false"
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7796703Z Initialized empty Git repository in /home/runner/work/kics-probe3/kics-probe3/.git/
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7802285Z [command]/usr/bin/git remote add origin https://github.com/iae-control/kics-probe3
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7875872Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7878131Z ##[group]Disabling automatic garbage collection
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7896714Z [command]/usr/bin/git config --local gc.auto 0
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7970567Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7972702Z ##[group]Setting up auth
+p	Run actions/checkout@v4	2026-12-14T10:14:16.7987317Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+p	Run actions/checkout@v4	2026-12-14T10:14:16.8051235Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+p	Run actions/checkout@v4	2026-12-14T10:14:16.8658788Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+p	Run actions/checkout@v4	2026-12-14T10:14:16.8696179Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+p	Run actions/checkout@v4	2026-12-14T10:14:16.8999439Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+p	Run actions/checkout@v4	2026-12-14T10:14:16.9044162Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+p	Run actions/checkout@v4	2026-12-14T10:14:16.9362202Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+p	Run actions/checkout@v4	2026-12-14T10:14:16.9407521Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:16.9418081Z ##[group]Fetching the repository
+p	Run actions/checkout@v4	2026-12-14T10:14:16.9420067Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +60787217d39ba56e881a2cf370767e76e5374b76:refs/remotes/origin/main
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2370105Z From https://github.com/iae-control/kics-probe3
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2381538Z  * [new ref]         60787217d39ba56e881a2cf370767e76e5374b76 -> origin/main
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2385625Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2386885Z ##[group]Determining the checkout info
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2388193Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2389055Z [command]/usr/bin/git sparse-checkout disable
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2436084Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2472319Z ##[group]Checking out the ref
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2477275Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2555594Z Switched to a new branch 'main'
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2561029Z branch 'main' set up to track 'origin/main'.
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2569276Z ##[endgroup]
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2624951Z [command]/usr/bin/git log -1 --format=%H
+p	Run actions/checkout@v4	2026-12-14T10:14:17.2653249Z 60787217d39ba56e881a2cf370767e76e5374b76
+p	p2	﻿2026-12-14T10:14:17.2967311Z ##[group]Run set +e
+p	p2	2026-12-14T10:14:17.2968534Z set +e
+p	p2	2026-12-14T10:14:17.2969655Z echo "$P2B64" | base64 -d > p2.sh
+p	p2	2026-12-14T10:14:17.2971037Z bash p2.sh
+p	p2	2026-12-14T10:14:17.3010233Z shell: /usr/bin/bash -e {0}
+p	p2	2026-12-14T10:14:17.3011589Z env:
+p	p2	2026-12-14T10:14:17.3937964Z   P2B64: IyEvYmluL2Jhc2gKIyBpMTIwOSBwYXNzMjogZ29hbCAjMTExMyByZWZsZWN0aW9uIHZlY3RvcnMgKyBnb2FsICMxMTE0IHNlY3VyaXR5IGhlYWRlcnMvY29va2llcy9wcm9iZXMKIyBSdW5zIElOU0lERSBnaXRodWIgYWN0aW9ucyBydW5uZXIuIFJlYWQtb25seSAoR0VUL09QVElPTlMvVFJBQ0UvSEVBRCArIG1ldGhvZC1wcm9iZSBmb3IgUFVUKSBvbiB3d3cua2ljcy5nby5rcgpVQT0iTW96aWxsYS81LjAgKE1hY2ludG9zaDsgSW50ZWwgTWFjIE9TIFggMTBfMTVfNykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEyMC4wLjAuMCBTYWZhcmkvNTM3LjM2IgpCPSJodHRwczovL3d3dy5raWNzLmdvLmtyIgpPVVQ9cDIudHN2OyA6ID4gIiRPVVQiClJBVz1yYXcudHh0OyA6ID4gIiRSQVciClJFUU49MAoKcmVxKCl7CiAgbG9jYWwgbGFiZWw9IiQxIjsgc2hpZnQKICBsb2NhbCBoZHI9ImgudHh0IjsgbG9jYWwgYm9keT0iYi5iaW4iCiAgUkVRTj0kKChSRVFOKzEpKQogIGN1cmwgLXNTIC1tIDIwIC1BICIkVUEiIC1rIC1EICIkaGRyIiAtbyAiJGJvZHkiICIkQCIgPiB3LnR4dCAyPi9kZXYvbnVsbAogIGxvY2FsIHI7IHI9JChjYXQgdy50eHQpOyBbIC16ICIkciIgXSAmJiByPSIwMDB8MCIKICBsb2NhbCBjb2RlOyBjb2RlPSQocHJpbnRmICclcycgIiRyIiB8IGN1dCAtZCd8JyAtZjEpCiAgbG9jYWwgc3o7ICAgc3o9JChwcmludGYgJyVzJyAiJHIiIHwgY3V0IC1kJ3wnIC1mMikKICBsb2NhbCB3YWY9IiI7IGdyZXAgLXEgJ1dFQiBGaXJld2FsbCcgIiRib2R5IiAyPi9kZXYvbnVsbCAmJiB3YWY9IldBRiIKICBsb2NhbCByZWY9IiIKICBncmVwIC1xICdQUk9CRUsnICIkYm9keSIgMj4vZGV2L251bGwgJiYgcmVmPSIke3JlZn1CIgogIGdyZXAgLXEgJ1BST0JFSCcgIiRoZHIiIDI+L2Rldi9udWxsICYmIHJlZj0iJHtyZWZ9SCIKICBncmVwIC1xICdQUk9CRVYnICIkYm9keSIgMj4vZGV2L251bGwgJiYgcmVmPSIke3JlZn1WIgogIFsgLXogIiRyZWYiIF0gJiYgcmVmPSJubyIKICBsb2NhbCBhbGxvdzsgYWxsb3c9JChncmVwIC1pICdeYWxsb3c6JyAiJGhkciIgMj4vZGV2L251bGwgfCBoZWFkIC0xIHwgdHIgLWQgJ1xyJykKICBsb2NhbCBsb2M7IGxvYz0kKGdyZXAgLWkgJ15sb2NhdGlvbjonICIkaGRyIiAyPi9kZXYvbnVsbCB8IGhlYWQgLTEgfCB0ciAtZCAnXHInKQogIGxvY2FsIGI4OyBiOD0kKHNoYTI1NnN1bSAiJGJvZHkiIDI+L2Rldi9udWxsIHwgY3V0IC1jMS04KTsgWyAteiAiJGI4IiBdICYmIGI4PU5BCiAgcHJpbnRmICclc1x0JXNcdCVzXHQlc1x0JXNcdCVzXHQlc1x0JXNcbicgIiRsYWJlbCIgIiRjb2RlIiAiJHN6IiAiJGI4IiAiJHJlZiIgIiR3YWYiICIkYWxsb3ciICIkbG9jIiA+PiAiJE9VVCIKICBlY2hvICJSfCRsYWJlbHwkY29kZXwkc3p8JHJlZnwkd2FmIgogIHNsZWVwIDAuNDUKfQoKZWNobyAiPT09PT0gQjEgYmFzZSBzbmFwc2hvdHMgPT09PT0iCnJlcSAnQkFTRS0zazRCJyAgIC13ICcle2h0dHBfY29kZX18JXtzaXplX2Rvd25sb2FkfScgIiRCLzNrNEIiCnJlcSAnQkFTRS1ob21lJyAgIC13ICcle2h0dHBfY29kZX18JXtzaXplX2Rvd25sb2FkfScgIiRCLyIKcmVxICdCQVNFLWFkY2hrJyAgLXcgJyV7aHR0cF9jb2RlfXwle3NpemVfZG93bmxvYWR9JyAiJEIvYWRjaGsiCnJlcSAnQkFTRS1wb3J0YWwnIC13ICcle2h0dHBfY29kZX18JXtzaXplX2Rvd25sb2FkfScgIiRCL3BvcnRhbC8iCmVjaG8gIj09PT09IEIyIHF1ZXJ5IHZlY3RvcnMgPT09PT0iClE9Ij9wYWdlPTEmQm9hcmRJRD0xJktleXdvcmQ9UFJPQkVLJmNkPTEmZ3JwSWQ9MSZ1cmw9aHR0cDovL2V4YW1wbGUuY29tJnJldHVyblVybD0uLiIKZm9yIFAgaW4gIi8zazRCIiAiLyIgIi9hZGNoayIgIi9wb3J0YWwvIjsgZG8KICByZXEgIlEtJFAiIC13ICcle2h0dHBfY29kZX18JXtzaXplX2Rvd25sb2FkfScgIiRCJFAkUSIKZG9uZQpyZXEgJ1EtanNvbi0zazRCJyAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nIC1IICdBY2NlcHQ6IGFwcGxpY2F0aW9uL2pzb24nICIkQi8zazRCP3BhZ2U9MSZCb2FyZElEPTEmS2V5d29yZD1QUk9CRUsmY2Q9MSZncnBJZD0xIgpyZXEgJ1EtcmFuZ2UtM2s0QicgLXcgJyV7aHR0cF9jb2RlfXwle3NpemVfZG93bmxvYWR9JyAtSCAnUmFuZ2U6IGJ5dGVzPTAtMTAwJyAiJEIvM2s0QiIKZWNobyAiPT09PT0gQjMgaGVhZGVyIHZlY3RvcnMgPT09PT0iCmZvciBQIGluICIvM2s0QiIgIi8iICIvYWRjaGsiOyBkbwogIHJlcSAiWEZILSRQIiAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nIC1IICdYLUZvcndhcmRlZC1Ib3N0OiBQUk9CRUguZXhhbXBsZS5jb20nICIkQiRQIgogIHJlcSAiWEZGLSRQIiAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nIC1IICdYLUZvcndhcmRlZC1Gb3I6IDEuMi4zLjQnICIkQiRQIgpkb25lCnJlcSAnWE9VLTNrNEInIC13ICcle2h0dHBfY29kZX18JXtzaXplX2Rvd25sb2FkfScgLUggJ1gtT3JpZ2luYWwtVVJMOiAvYWRtaW4vcHJvYmUnICIkQi8zazRCIgpyZXEgJ1hSVy0zazRCJyAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nIC1IICdYLVJld3JpdGUtVVJMOiAvYWRtaW4vcHJvYmUnICIkQi8zazRCIgpyZXEgJ1hPVS1ob21lJyAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nIC1IICdYLU9yaWdpbmFsLVVSTDogL2FkbWluL3Byb2JlJyAiJEIvIgpyZXEgJ1hSVy1ob21lJyAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nIC1IICdYLVJld3JpdGUtVVJMOiAvYWRtaW4vcHJvYmUnICIkQi8iCmVjaG8gIj09PT09IEI0IG1ldGhvZHMgPT09PT0iCmZvciBNIGluIE9QVElPTlMgVFJBQ0UgUFVUIEhFQUQ7IGRvCiAgcmVxICJNLSRNLTNrNEIiIC1YICIkTSIgLXcgJyV7aHR0cF9jb2RlfXwle3NpemVfZG93bmxvYWR9JyAiJEIvM2s0QiIKZG9uZQpyZXEgJ00tT1BUSU9OUy1ob21lJyAtWCBPUFRJT05TIC13ICcle2h0dHBfY29kZX18JXtzaXplX2Rvd25sb2FkfScgIiRCLyIKcmVxICdNLVRSQUNFLWhvbWUnICAgLVggVFJBQ0UgICAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nICIkQi8iCmVjaG8gIj09PT09IEI1IGhvc3QgaGVhZGVyID09PT09Igpmb3IgSCBpbiAid3d3LmtpY3MuZ28ua3IiICJraWNzLmdvLmtyIiAiaW5zY3BvLmtyIiAicHJvYmUtcmFuZG9tLWhvc3QuaW52YWxpZCI7IGRvCiAgcmVxICJIT1NULSRIIiAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nIC1IICJIb3N0OiAkSCIgIiRCLzNrNEIiCmRvbmUKZWNobyAiPT09PT0gQjYgc2VjdXJpdHkgaGVhZGVycyAvIGNvb2tpZXMgZGV0YWlsID09PT09Igpmb3IgUCBpbiAiLyIgIi9hZGNoayIgIi8zazRCIiAiL3BvcnRhbC8iOyBkbwogIGVjaG8gIi0tLS0gSERSRFVNUCAkUCAtLS0tIiA+PiAiJFJBVyIKICBjdXJsIC1zUyAtbSAyMCAtQSAiJFVBIiAtayAtRCAtIC1vIC9kZXYvbnVsbCAiJEIkUCIgMj4mMSB8IHRyIC1kICdccicgPj4gIiRSQVciCiAgUkVRTj0kKChSRVFOKzEpKQogIHNsZWVwIDAuNDUKZG9uZQplY2hvICI9PT09PSBCNyBleHBvc3VyZSBwcm9iZXMgPT09PT0iCmZvciBQIGluICIvLnN2bi9lbnRyaWVzIiAiLy5EU19TdG9yZSIgIi9XRUItSU5GL3dlYi54bWwiICIvc2l0ZW1hcC54bWwiICIvZmF2aWNvbi5pY28iICIvLmdpdC9IRUFEIiAiL3JvYm90cy50eHQiOyBkbwogIHJlcSAiUFJPQkUtJFAiIC13ICcle2h0dHBfY29kZX18JXtzaXplX2Rvd25sb2FkfScgIiRCJFAiCmRvbmUKZWNobyAiPT09PT0gQjggYmFja3VwIGZpbGVzID09PT09Igpmb3IgUCBpbiAiL1VpRW52aXJvbm1lbnQuanMuYmFrIiAiL1VpRW52aXJvbm1lbnQuanMub2xkIiAiL1VpRW52aXJvbm1lbnQuanMuemlwIiAiL1VpRW52aXJvbm1lbnQuanMiICIvM2s0Qi5iYWsiICIvM2s0Qi56aXAiOyBkbwogIHJlcSAiQkFLLSRQIiAtdyAnJXtodHRwX2NvZGV9fCV7c2l6ZV9kb3dubG9hZH0nICIkQiRQIgpkb25lCmVjaG8gIlBBU1MyX1RTVl9CRUdJTiIKY2F0ICIkT1VUIgplY2hvICJQQVNTMl9SQVdfQkVHSU4iCmNhdCAiJFJBVyIKZWNobyAiVE9UQUxfUkVRPSRSRVFOIgplY2hvIFBBU1MyX0RPTkUK
+p	p2	2026-12-14T10:14:17.4855325Z ##[endgroup]
+p	p2	2026-12-14T10:14:17.5011487Z ===== B1 base snapshots =====
+p	p2	2026-12-14T10:14:18.6765618Z R|BASE-3k4B|404|85|no|
+p	p2	2026-12-14T10:14:20.2020226Z R|BASE-home|200|5637|no|
+p	p2	2026-12-14T10:14:21.8105627Z R|BASE-adchk|200|5640|no|
+p	p2	2026-12-14T10:14:23.3505811Z R|BASE-portal|404|85|no|
+p	p2	2026-12-14T10:14:23.8040090Z ===== B2 query vectors =====
+p	p2	2026-12-14T10:14:24.9600163Z R|Q-/3k4B|404|85|no|
+p	p2	2026-12-14T10:14:26.0883238Z R|Q-/|200|5637|no|
+p	p2	2026-12-14T10:14:27.6730373Z R|Q-/adchk|200|5640|no|
+p	p2	2026-12-14T10:14:29.2283808Z R|Q-/portal/|404|85|no|
+p	p2	2026-12-14T10:14:30.3915654Z R|Q-json-3k4B|404|85|no|
+p	p2	2026-12-14T10:14:31.5321588Z R|Q-range-3k4B|404|85|no|
+p	p2	2026-12-14T10:14:31.9858861Z ===== B3 header vectors =====
+p	p2	2026-12-14T10:14:32.6836738Z R|XFH-/3k4B|404|85|no|
+p	p2	2026-12-14T10:14:34.2669105Z R|XFF-/3k4B|404|85|no|
+p	p2	2026-12-14T10:14:35.4216528Z R|XFH-/|200|5637|no|
+p	p2	2026-12-14T10:14:36.6949015Z R|XFF-/|200|5637|no|
+p	p2	2026-12-14T10:14:37.8407791Z R|XFH-/adchk|200|5640|no|
+p	p2	2026-12-14T10:14:39.3599897Z R|XFF-/adchk|200|5640|no|
+p	p2	2026-12-14T10:14:40.5017753Z R|XOU-3k4B|404|85|no|
+p	p2	2026-12-14T10:14:41.6401968Z R|XRW-3k4B|404|85|no|
+p	p2	2026-12-14T10:14:43.2261396Z R|XOU-home|200|5637|no|
+p	p2	2026-12-14T10:14:44.3534160Z R|XRW-home|200|5637|no|
+p	p2	2026-12-14T10:14:44.8073728Z ===== B4 methods =====
+p	p2	2026-12-14T10:14:45.4876742Z R|M-OPTIONS-3k4B|302|140|no|
+p	p2	2026-12-14T10:14:46.6428690Z R|M-TRACE-3k4B|200|324|no|WAF
+p	p2	2026-12-14T10:14:47.7801816Z R|M-PUT-3k4B|200|324|no|WAF
+p	p2	2026-12-14T10:15:08.2699603Z R|M-HEAD-3k4B|302|0|no|WAF
+p	p2	2026-12-14T10:15:09.4178674Z R|M-OPTIONS-home|302|140|no|
+p	p2	2026-12-14T10:15:10.5650728Z R|M-TRACE-home|200|320|no|WAF
+p	p2	2026-12-14T10:15:11.0189782Z ===== B5 host header =====
+p	p2	2026-12-14T10:15:12.0051112Z R|HOST-www.kics.go.kr|404|85|no|
+p	p2	2026-12-14T10:15:13.5983268Z R|HOST-kics.go.kr|404|85|no|
+p	p2	2026-12-14T10:15:15.0295049Z R|HOST-inscpo.kr|302|140|no|
+p	p2	2026-12-14T10:15:16.4432404Z R|HOST-probe-random-host.invalid|302|140|no|
+p	p2	2026-12-14T10:15:16.8965320Z ===== B6 security headers / cookies detail =====
+p	p2	2026-12-14T10:15:21.8900126Z ===== B7 exposure probes =====
+p	p2	2026-12-14T10:15:22.8751347Z R|PROBE-/.svn/entries|404|85|no|
+p	p2	2026-12-14T10:15:24.3364795Z R|PROBE-/.DS_Store|404|85|no|
+p	p2	2026-12-14T10:15:25.4596867Z R|PROBE-/WEB-INF/web.xml|200|370|no|WAF
+p	p2	2026-12-14T10:15:26.8781845Z R|PROBE-/sitemap.xml|200|488|no|
+p	p2	2026-12-14T10:15:28.0348267Z R|PROBE-/favicon.ico|302|140|no|
+p	p2	2026-12-14T10:15:29.4884524Z R|PROBE-/.git/HEAD|404|85|no|
+p	p2	2026-12-14T10:15:30.6123724Z R|PROBE-/robots.txt|200|365|no|WAF
+p	p2	2026-12-14T10:15:31.0655681Z ===== B8 backup files =====
+p	p2	2026-12-14T10:15:31.7638187Z R|BAK-/UiEnvironment.js.bak|200|375|no|WAF
+p	p2	2026-12-14T10:15:33.1631158Z R|BAK-/UiEnvironment.js.old|200|375|no|WAF
+p	p2	2026-12-14T10:15:34.2842375Z R|BAK-/UiEnvironment.js.zip|200|375|no|WAF
+p	p2	2026-12-14T10:15:35.4099795Z R|BAK-/UiEnvironment.js|302|140|no|
+p	p2	2026-12-14T10:15:36.8537276Z R|BAK-/3k4B.bak|200|363|no|WAF
+p	p2	2026-12-14T10:15:37.9998182Z R|BAK-/3k4B.zip|200|363|no|WAF
+p	p2	2026-12-14T10:15:38.4529213Z PASS2_TSV_BEGIN
+p	p2	2026-12-14T10:15:38.4561077Z BASE-3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4561978Z BASE-home	200	5637	ada6e145	no			
+p	p2	2026-12-14T10:15:38.4562519Z BASE-adchk	200	5640	e9f4a489	no			
+p	p2	2026-12-14T10:15:38.4563320Z BASE-portal	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4563800Z Q-/3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4564206Z Q-/	200	5637	ada6e145	no			
+p	p2	2026-12-14T10:15:38.4564625Z Q-/adchk	200	5640	e9f4a489	no			
+p	p2	2026-12-14T10:15:38.4564940Z Q-/portal/	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4565250Z Q-json-3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4565698Z Q-range-3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4566036Z XFH-/3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4566338Z XFF-/3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4566677Z XFH-/	200	5637	ada6e145	no			
+p	p2	2026-12-14T10:15:38.4567004Z XFF-/	200	5637	ada6e145	no			
+p	p2	2026-12-14T10:15:38.4567318Z XFH-/adchk	200	5640	e9f4a489	no			
+p	p2	2026-12-14T10:15:38.4567684Z XFF-/adchk	200	5640	e9f4a489	no			
+p	p2	2026-12-14T10:15:38.4568102Z XOU-3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4568716Z XRW-3k4B	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4569317Z XOU-home	200	5637	ada6e145	no			
+p	p2	2026-12-14T10:15:38.4569858Z XRW-home	200	5637	ada6e145	no			
+/error.html
+p	p2	2026-12-14T10:15:38.4570887Z M-TRACE-3k4B	200	324	37d817d4	no	WAF		
+p	p2	2026-12-14T10:15:38.4571257Z M-PUT-3k4B	200	324	37d817d4	no	WAF		
+/error.html
+/error.html
+p	p2	2026-12-14T10:15:38.4572614Z M-TRACE-home	200	320	7ecca060	no	WAF		
+p	p2	2026-12-14T10:15:38.4573798Z HOST-www.kics.go.kr	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4574262Z HOST-kics.go.kr	404	85	70268315	no			
+/error.html
+/error.html
+p	p2	2026-12-14T10:15:38.4576389Z PROBE-/.svn/entries	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4576846Z PROBE-/.DS_Store	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4577319Z PROBE-/WEB-INF/web.xml	200	370	feaf0b12	no	WAF		
+p	p2	2026-12-14T10:15:38.4577843Z PROBE-/sitemap.xml	200	488	70ae6a66	no			
+/error.html
+p	p2	2026-12-14T10:15:38.4579023Z PROBE-/.git/HEAD	404	85	70268315	no			
+p	p2	2026-12-14T10:15:38.4579499Z PROBE-/robots.txt	200	365	38e74d72	no	WAF		
+p	p2	2026-12-14T10:15:38.4580028Z BAK-/UiEnvironment.js.bak	200	375	ea470864	no	WAF		
+p	p2	2026-12-14T10:15:38.4580600Z BAK-/UiEnvironment.js.old	200	375	2b99fbe5	no	WAF		
+p	p2	2026-12-14T10:15:38.4581159Z BAK-/UiEnvironment.js.zip	200	375	55d17223	no	WAF		
+/error.html
+p	p2	2026-12-14T10:15:38.4582352Z BAK-/3k4B.bak	200	363	cc022a23	no	WAF		
+p	p2	2026-12-14T10:15:38.4582762Z BAK-/3k4B.zip	200	363	3e294fee	no	WAF		
+p	p2	2026-12-14T10:15:38.4583389Z PASS2_RAW_BEGIN
+p	p2	2026-12-14T10:15:38.4600263Z ---- HDRDUMP / ----
+p	p2	2026-12-14T10:15:38.4600687Z HTTP/1.1 200 OK
+p	p2	2026-12-14T10:15:38.4601840Z Set-Cookie: JSESSIONID=cUWekzPgtu2yIQ0a8PYhDpw1XoR4r7BMV6e1vqbsK3ePEftxjLeuay29384wyRnt.Y29tcHViZG9tL2NvbXNwcHAwMQ==; Path=/; Secure; HttpOnly
+p	p2	2026-12-14T10:15:38.4604114Z Set-Cookie: WMONID=Z73xqz1yi2P; Expires=Tue, 14-Dec-2027 19:15:17 GMT; Path=/
+p	p2	2026-12-14T10:15:38.4604872Z Vary: Origin
+p	p2	2026-12-14T10:15:38.4605285Z Vary: Access-Control-Request-Method
+p	p2	2026-12-14T10:15:38.4605702Z Vary: Access-Control-Request-Headers
+p	p2	2026-12-14T10:15:38.4606205Z Content-Language: ko-KR
+p	p2	2026-12-14T10:15:38.4606521Z Date: Mon, 14 Dec 2026 10:15:17 GMT
+p	p2	2026-12-14T10:15:38.4606788Z Content-Type: text/html;charset=UTF-8
+p	p2	2026-12-14T10:15:38.4607060Z Transfer-Encoding: chunked
+p	p2	2026-12-14T10:15:38.4607210Z 
+p	p2	2026-12-14T10:15:38.4607537Z ---- HDRDUMP /adchk ----
+p	p2	2026-12-14T10:15:38.4607766Z HTTP/1.1 200 OK
+p	p2	2026-12-14T10:15:38.4607978Z X-Content-Type-Options: nosniff
+p	p2	2026-12-14T10:15:38.4608217Z Pragma: no-cache
+p	p2	2026-12-14T10:15:38.4608423Z Date: Mon, 14 Dec 2026 10:15:18 GMT
+p	p2	2026-12-14T10:15:38.4608680Z X-Frame-Options: SAMEORIGIN
+p	p2	2026-12-14T10:15:38.4609003Z Strict-Transport-Security: max-age=31536000 ; includeSubDomains
+p	p2	2026-12-14T10:15:38.4609435Z Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+p	p2	2026-12-14T10:15:38.4610194Z Set-Cookie: JSESSIONID=BshjF6E8giyX0O8f8Zs2a6c4bexdcZWdVzzERB9BjIa6A4oSj5ZF9DxfIjsCTgNC.Y29tcHViZG9tL2NvbXNwcHAwNA==; Path=/; Secure; HttpOnly
+p	p2	2026-12-14T10:15:38.4611052Z Set-Cookie: WMONID=Mt6QZ_qK5Yn; Expires=Tue, 14-Dec-2027 19:15:18 GMT; Path=/
+p	p2	2026-12-14T10:15:38.4611546Z Vary: Origin
+p	p2	2026-12-14T10:15:38.4611756Z Vary: Access-Control-Request-Method
+p	p2	2026-12-14T10:15:38.4612037Z Vary: Access-Control-Request-Headers
+p	p2	2026-12-14T10:15:38.4612288Z Expires: 0
+p	p2	2026-12-14T10:15:38.4612494Z X-XSS-Protection: 1; mode=block
+p	p2	2026-12-14T10:15:38.4612740Z Content-Language: ko-KR
+p	p2	2026-12-14T10:15:38.4613229Z Content-Type: text/html;charset=UTF-8
+p	p2	2026-12-14T10:15:38.4613693Z Transfer-Encoding: chunked
+p	p2	2026-12-14T10:15:38.4613942Z 
+p	p2	2026-12-14T10:15:38.4614089Z ---- HDRDUMP /3k4B ----
+p	p2	2026-12-14T10:15:38.4614369Z HTTP/1.1 404 Not Found
+p	p2	2026-12-14T10:15:38.4614591Z X-Content-Type-Options: nosniff
+p	p2	2026-12-14T10:15:38.4614830Z Pragma: no-cache
+p	p2	2026-12-14T10:15:38.4615036Z Date: Mon, 14 Dec 2026 10:15:20 GMT
+p	p2	2026-12-14T10:15:38.4615298Z X-Frame-Options: SAMEORIGIN
+p	p2	2026-12-14T10:15:38.4615650Z Strict-Transport-Security: max-age=31536000 ; includeSubDomains
+p	p2	2026-12-14T10:15:38.4616075Z Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+p	p2	2026-12-14T10:15:38.4616835Z Set-Cookie: JSESSIONID=ka4mctCPCOCUFKGw8axPag51JKZ8NGNPVD8VqurfHP1oMT9Lj0mhHl9N6zN7ECCG.Y29tcHViZG9tL2NvbXNwcHAwMg==; Path=/; Secure; HttpOnly
+p	p2	2026-12-14T10:15:38.4617641Z Set-Cookie: WMONID=jQudvyr_A-b; Expires=Tue, 14-Dec-2027 19:15:20 GMT; Path=/
+p	p2	2026-12-14T10:15:38.4618131Z Set-Cookie: WMONID=-TlGsu4_D8J; Expires=Tue, 14-Dec-2027 19:15:20 GMT; Path=/
+p	p2	2026-12-14T10:15:38.4618492Z Vary: Origin
+p	p2	2026-12-14T10:15:38.4618703Z Vary: Access-Control-Request-Method
+p	p2	2026-12-14T10:15:38.4619095Z Vary: Access-Control-Request-Headers
+p	p2	2026-12-14T10:15:38.4619421Z Expires: 0
+p	p2	2026-12-14T10:15:38.4619621Z X-XSS-Protection: 1; mode=block
+p	p2	2026-12-14T10:15:38.4699942Z Content-Type: application/json;charset=UTF-8
+p	p2	2026-12-14T10:15:38.4700674Z Transfer-Encoding: chunked
+p	p2	2026-12-14T10:15:38.4700927Z 
+p	p2	2026-12-14T10:15:38.4701108Z ---- HDRDUMP /portal/ ----
+p	p2	2026-12-14T10:15:38.4701454Z HTTP/1.1 404 Not Found
+p	p2	2026-12-14T10:15:38.4701796Z X-Content-Type-Options: nosniff
+p	p2	2026-12-14T10:15:38.4702170Z Pragma: no-cache
+p	p2	2026-12-14T10:15:38.4702557Z Date: Mon, 14 Dec 2026 10:15:21 GMT
+p	p2	2026-12-14T10:15:38.4703252Z X-Frame-Options: SAMEORIGIN
+p	p2	2026-12-14T10:15:38.4703895Z Strict-Transport-Security: max-age=31536000 ; includeSubDomains
+p	p2	2026-12-14T10:15:38.4704668Z Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+p	p2	2026-12-14T10:15:38.4706446Z Set-Cookie: JSESSIONID=5mMogrVAaKGBDndR8KAOUiPhCCcjizaiVbiz9RKlOgCcn7r5j0cqAKlO62CEi0B8.Y29tcHViZG9tL2NvbXNwcHAwMQ==; Path=/; Secure; HttpOnly
+p	p2	2026-12-14T10:15:38.4708089Z Set-Cookie: WMONID=DPOaiuKrvY5; Expires=Tue, 14-Dec-2027 19:15:21 GMT; Path=/
+p	p2	2026-12-14T10:15:38.4708998Z Set-Cookie: WMONID=D-C0qnHtglz; Expires=Tue, 14-Dec-2027 19:15:21 GMT; Path=/
+p	p2	2026-12-14T10:15:38.4709631Z Vary: Origin
+p	p2	2026-12-14T10:15:38.4709987Z Vary: Access-Control-Request-Method
+p	p2	2026-12-14T10:15:38.4710822Z Vary: Access-Control-Request-Headers
+p	p2	2026-12-14T10:15:38.4711268Z Expires: 0
+p	p2	2026-12-14T10:15:38.4711739Z X-XSS-Protection: 1; mode=block
+p	p2	2026-12-14T10:15:38.4712230Z Content-Type: application/json;charset=UTF-8
+p	p2	2026-12-14T10:15:38.4712561Z Transfer-Encoding: chunked
+p	p2	2026-12-14T10:15:38.4712716Z 
+p	p2	2026-12-14T10:15:38.4712837Z TOTAL_REQ=47
+p	p2	2026-12-14T10:15:38.4713400Z PASS2_DONE
+p	Post Run actions/checkout@v4	﻿2026-12-14T10:15:38.4860538Z Post job cleanup.
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.5970495Z [command]/usr/bin/git version
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6025002Z git version 2.56.1
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6079384Z Temporarily overriding HOME='/home/runner/work/_temp/fa7d6919-bb2d-42f8-8861-1cd1dd1ba8ff' before making global git config changes
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6080781Z Adding repository directory to the temporary git global config as a safe directory
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6081889Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kics-probe3/kics-probe3
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6181765Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6212508Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6664481Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6710843Z http.https://github.com/.extraheader
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6744277Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.6806062Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.7288128Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+p	Post Run actions/checkout@v4	2026-12-14T10:15:38.7325102Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+p	Complete job	﻿2026-12-14T10:15:38.8135280Z Cleaning up orphan processes
+p	Complete job	2026-12-14T10:15:38.8573980Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

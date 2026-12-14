@@ -1,0 +1,45 @@
+PASS2_TSV_BEGIN
+BASE-3k4B	404	85	70268315	no			
+BASE-home	200	5637	ada6e145	no			
+BASE-adchk	200	5640	e9f4a489	no			
+BASE-portal	404	85	70268315	no			
+Q-/3k4B	404	85	70268315	no			
+Q-/	200	5637	ada6e145	no			
+Q-/adchk	200	5640	e9f4a489	no			
+Q-/portal/	404	85	70268315	no			
+Q-json-3k4B	404	85	70268315	no			
+Q-range-3k4B	404	85	70268315	no			
+XFH-/3k4B	404	85	70268315	no			
+XFF-/3k4B	404	85	70268315	no			
+XFH-/	200	5637	ada6e145	no			
+XFF-/	200	5637	ada6e145	no			
+XFH-/adchk	200	5640	e9f4a489	no			
+XFF-/adchk	200	5640	e9f4a489	no			
+XOU-3k4B	404	85	70268315	no			
+XRW-3k4B	404	85	70268315	no			
+XOU-home	200	5637	ada6e145	no			
+XRW-home	200	5637	ada6e145	no			
+/error.html
+M-TRACE-3k4B	200	324	37d817d4	no	WAF		
+M-PUT-3k4B	200	324	37d817d4	no	WAF		
+/error.html
+/error.html
+M-TRACE-home	200	320	7ecca060	no	WAF		
+HOST-www.kics.go.kr	404	85	70268315	no			
+HOST-kics.go.kr	404	85	70268315	no			
+/error.html
+/error.html
+PROBE-/.svn/entries	404	85	70268315	no			
+PROBE-/.DS_Store	404	85	70268315	no			
+PROBE-/WEB-INF/web.xml	200	370	feaf0b12	no	WAF		
+PROBE-/sitemap.xml	200	488	70ae6a66	no			
+/error.html
+PROBE-/.git/HEAD	404	85	70268315	no			
+PROBE-/robots.txt	200	365	38e74d72	no	WAF		
+BAK-/UiEnvironment.js.bak	200	375	ea470864	no	WAF		
+BAK-/UiEnvironment.js.old	200	375	2b99fbe5	no	WAF		
+BAK-/UiEnvironment.js.zip	200	375	55d17223	no	WAF		
+/error.html
+BAK-/3k4B.bak	200	363	cc022a23	no	WAF		
+BAK-/3k4B.zip	200	363	3e294fee	no	WAF		
+PASS2_RAW_BEGIN
